@@ -1,4 +1,4 @@
-# Testování dovedlností
+# Testování dovedností
 ## Semestrální práce
 2021ALGSemestral.Voderka.Testovani
 
@@ -39,3 +39,6 @@ Vytvoření konzolové aplikace, určené k testování znalostí studentů. Pro
 +        4 byte - int, čas vyplňování testu
 
 ## 3. Testovací sada
+
+## 4. Externí knihovna javax.sound
+Využíváme primárně knihovnu javax.sound.sampled.Clip. Ta slouží k přehrávání zvuku bez využití reálného času, takže se hodí pro přehrání krátkého zvuku, jako je to v této aplikaci. Nejprve musíme nastavit soubor s cestou jako je to například u textových souborů. Poté nastavíme soubor jako AudioInputStream, získáme o něm informace. Poté můžeme otevřít kanál a přehrát zvuk. Po přehrání stačí pouze uzavřít kanál (podobně jako soubor, ze kterého čteme). Zvuk tedy přehráváme v programu přímo, existují i metody, které spustí zvuk, ale už nekontrolují konec a program běží dál během přehrávání.
