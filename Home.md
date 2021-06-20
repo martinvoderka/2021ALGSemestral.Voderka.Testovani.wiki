@@ -25,7 +25,7 @@ Vytvoření konzolové aplikace, určené k testování znalostí studentů. Pro
 +         3.3. Výpis do konzole
 
 ### b) Class diagram
-![classDiagram](https://user-images.githubusercontent.com/80447084/119663775-f7cd4800-be32-11eb-87a4-f66e6cbc7a5e.png)
+![SemestralClassDiag](https://user-images.githubusercontent.com/80447084/122689972-a2643b00-d226-11eb-8308-073bd21128db.png)
 
 ### c) Vstupní a výstupní soubory
 +    soubor s otázkami questions.txt
