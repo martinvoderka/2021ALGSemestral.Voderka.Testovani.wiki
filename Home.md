@@ -15,14 +15,10 @@ Vytvoření konzolové aplikace, určené k testování znalostí studentů. Pro
 +         1.1. Načítání otázek 
 +         1.2. Porovnávání uživatelské odpovědi se správnou odpovědí
 +         1.3. Ukládání výsledků uživatele
-+     2. Načítání výsledků seřazených podle získaných bodů
++     2. Načítání výsledků seřazených
 +         2.1. Načtení výsledků ze souboru do listu
 +         2.2. Srovnání jednotlivých výsledků podle bodů
-+         2.3. Výpis do konzole
-+     3. Načítání výsledků seřazených podle času
-+         3.1. Načtení výsledků ze souboru do listu
-+         3.2. Srovnání jednotlivých výsledků podle času
-+         3.3. Výpis do konzole
++         2.3. Srovnání jednotlivých výsledků podle času
 
 ### b) Class diagram
 ![SemestralClassDiag](https://user-images.githubusercontent.com/80447084/122689972-a2643b00-d226-11eb-8308-073bd21128db.png)
