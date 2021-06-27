@@ -16,12 +16,12 @@ Vytvoření konzolové aplikace, určené k testování znalostí studentů. Pro
 +         1.2. Porovnávání uživatelské odpovědi se správnou odpovědí
 +         1.3. Ukládání výsledků uživatele
 +     2. Načítání výsledků seřazených
-+         2.1. Načtení výsledků ze souboru do listu
++         2.1. Načtení výsledků ze souboru
 +         2.2. Srovnání jednotlivých výsledků podle bodů
 +         2.3. Srovnání jednotlivých výsledků podle času
 
 ### b) Class diagram
-![SemestralClassDiag](https://user-images.githubusercontent.com/80447084/122689972-a2643b00-d226-11eb-8308-073bd21128db.png)
+![ClassDiagCreately](https://user-images.githubusercontent.com/80447084/123559952-80773500-d79f-11eb-8c65-e8eb9c2bf2dc.png)
 
 ### c) Vstupní a výstupní soubory
 +    soubor s otázkami questions.txt
